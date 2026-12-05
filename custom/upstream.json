@@ -1,8 +1,8 @@
 {
   "repository": "Supermedo/bloodborne_pc",
-  "tag": "windows-v1.9.8.6",
-  "commit": "b69561c0fae84f115db00110d28442ee5f3672d5",
-  "package_sha256": "sha256:182be6863141c9c7e4622731e67a2c25ee3dfe97f62255bfb2af1a194c673317",
+  "tag": "windows-v1.9.8.7",
+  "commit": "968f2da09336cf52d7f1f06e5ab2c67eaea5e95e",
+  "package_sha256": "sha256:33be97c625d964c40304d60450fce054965a7bd8ee548a63c4dd5256342d59e0",
   "custom_repository": "yshtonytc/bloodborne-custom",
   "custom_branch": "custom"
 }
